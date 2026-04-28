@@ -1,0 +1,8 @@
+../App/App/app.c:92:6:App_Init	1
+../App/App/app.c:104:6:App_Update	89
+../App/App/app.c:635:13:Save_LoadSlotStatus	3
+../App/App/app.c:652:13:Save_WriteSlot	1
+../App/App/app.c:664:13:Load_ReadSlot	1
+../App/App/app.c:672:14:Load_CalcPeak	4
+../App/App/app.c:696:13:Load_DeleteSlot	1
+../App/App/app.c:706:12:CompareFFT	21

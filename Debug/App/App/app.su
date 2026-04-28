@@ -1,0 +1,8 @@
+../App/App/app.c:92:6:App_Init	8	static
+../App/App/app.c:104:6:App_Update	88	static
+../App/App/app.c:635:13:Save_LoadSlotStatus	24	static
+../App/App/app.c:652:13:Save_WriteSlot	24	static
+../App/App/app.c:664:13:Load_ReadSlot	24	static
+../App/App/app.c:672:14:Load_CalcPeak	32	static
+../App/App/app.c:696:13:Load_DeleteSlot	24	static
+../App/App/app.c:706:12:CompareFFT	88	static

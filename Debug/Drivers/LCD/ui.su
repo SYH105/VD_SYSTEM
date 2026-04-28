@@ -1,0 +1,7 @@
+../Drivers/LCD/ui.c:23:6:UI_DrawMainMenu	56	static
+../Drivers/LCD/ui.c:82:6:UI_DrawMeasureSlots	48	static
+../Drivers/LCD/ui.c:138:6:UI_DrawSaveSlots	48	static
+../Drivers/LCD/ui.c:202:6:UI_DrawLoadSlots	48	static
+../Drivers/LCD/ui.c:259:6:UI_DrawDeletePopup	48	static
+../Drivers/LCD/ui.c:287:6:UI_DrawSettingsMenu	64	static
+../Drivers/LCD/ui.c:367:6:UI_DrawLegend	16	static
